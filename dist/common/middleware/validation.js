@@ -1,0 +1,25 @@
+import { AppError } from '../utils/errorHandeling.js';
+export const Validation = (schema) => {
+    return async (req, res, next) => {
+        const ResultError = [];
+        for (const key of Object.keys(schema)) {
+            if (req.file) {
+                req.body.attachment = req.file;
+            }
+            if (req.files) {
+                req.body.attachments = req.files;
+            }
+            if (!schema[key])
+                continue;
+            const result = schema[key].safeParse(req[key]);
+            if (!result.success) {
+                ResultError.push(result.error.message);
+            }
+            if (ResultError.length > 0) {
+                throw new AppError(JSON.parse(ResultError.join(", ")), 400);
+            }
+        }
+        next();
+    };
+};
+//# sourceMappingURL=validation.js.map

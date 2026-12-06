@@ -1,0 +1,1 @@
+{"version":3,"file":"request.type.d.ts","sourceRoot":"","sources":["../../../src/common/utils/request.type.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,UAAU,CAAA;AAChD,OAAO,KAAK,EAAE,KAAK,EAAE,MAAM,+BAA+B,CAAA;AAE1D,OAAO,CAAC,MAAM,CAAC;IACX,UAAU,OAAO,CAAC;QACd,UAAU,OAAO;YACb,IAAI,EAAE,gBAAgB,CAAC,KAAK,CAAC,CAAA;SAChC;KACJ;CACJ;AAED,OAAO,EAAE,CAAA"}

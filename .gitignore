@@ -1,0 +1,5 @@
+dist/config/*
+!dist/config/config.service.js
+node_modules
+src/config/*
+!src/config/config.service.js
